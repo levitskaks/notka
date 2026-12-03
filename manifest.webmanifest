@@ -1,0 +1,16 @@
+{
+  "name": "Нотка — учимся играть на пианино",
+  "short_name": "Нотка",
+  "description": "Уроки пианино с совой Нотой: песенки, упражнения и наклейки.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eaf3ff",
+  "theme_color": "#7b5cff",
+  "lang": "ru",
+  "icons": [
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
